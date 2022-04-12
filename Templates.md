@@ -58,3 +58,31 @@ Does this require any third-party integrations?
 ## Notes
 
 ```
+
+## Initiative Template
+
+This template is for feature proposals that span multiple epics and/or are cross-team collaborations.
+
+```
+## Initiative Type
+
+- Product
+- Community
+- Process
+- Other
+
+## Overview
+
+### Background:
+
+### Problem:
+
+### Potential Solution(s):
+
+### Opportunity:
+
+### Measuring Success:
+
+## Notes
+
+```
