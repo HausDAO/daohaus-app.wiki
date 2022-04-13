@@ -5,3 +5,6 @@ This page includes links to docs specific for devs looking to contribute or buil
 - [ ] DAOhaus v2 stack overview
 - [ ] Contributor Guidelines
 - [ ] Setting up your local dev environment
+
+In depth docs here:
+[Developer Docs](https://daohaus.club/docs/devs)
