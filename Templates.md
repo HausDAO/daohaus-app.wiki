@@ -10,6 +10,11 @@ This template should be used when reporting bugs for v2
 
 ## Actual Behavior
 
+## Additional Questions 
+-[ ] Is there a security breach? 
+-[ ] Is there an issue with the smart contracts? 
+-[ ] Is there a loss of funds, shares or loot? 
+
 ## Application area
 - Front end (include page/section)
 - Subgraph
