@@ -1,5 +1,31 @@
 These are templates that we decided to not add as Issue templates but that we still want to include for future use.
 
+## Bug Template 
+
+This template should be used when reporting bugs for v2
+
+```
+
+## Expected Behavior
+
+## Actual Behavior
+
+## Application area
+- Front end (include page/section)
+- Subgraph
+- API
+- Contracts 
+- Integrations / Boosts
+
+Please include a link to the page where you see the error.
+
+## More Details
+Add any relevant context to help the developer quickly identify the issue
+- Step to reproduce
+- Screenshots
+- Possible solution ideas
+```
+
 ## Spec Template
 
 
@@ -86,3 +112,4 @@ This template is for feature proposals that span multiple epics and/or are cross
 ## Notes
 
 ```
+
