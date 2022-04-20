@@ -2,34 +2,7 @@ These are templates that we decided to not add as Issue templates but that we st
 
 ## Bug Template 
 
-This template should be used when reporting bugs for v2
 
-```
-
-## Expected Behavior
-
-## Actual Behavior
-
-## Additional Questions 
--[ ] Is there a security breach? 
--[ ] Is there an issue with the smart contracts? 
--[ ] Is there a loss of funds, shares or loot? 
-
-## Application area
-- Front end (include page/section)
-- Subgraph
-- API
-- Contracts 
-- Integrations / Boosts
-
-Please include a link to the page where you see the error.
-
-## More Details
-Add any relevant context to help the developer quickly identify the issue
-- Step to reproduce
-- Screenshots
-- Possible solution ideas
-```
 
 ## Spec Template
 
