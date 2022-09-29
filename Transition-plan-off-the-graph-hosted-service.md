@@ -27,4 +27,9 @@ Monitor fees to determine whether and where optimizations are most necessary. [T
 
 ## Phase 5
 
-Make optimizations 
+Make optimizations based on phase 4. Determined by cost and benefit, address the issues with unneeded queries and jobs that can be removed resulting in minor UX degradations. The tasks for these are:
+
+- https://github.com/HausDAO/daohaus-app/issues/2009
+- https://github.com/HausDAO/daohaus-app/issues/2010
+
+but tackling these should be based on need, and are not necessary unless it will significantly help in maintaining low query fees for the project.
